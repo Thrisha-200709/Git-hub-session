@@ -11,7 +11,7 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
-    color:white;
+    color:rgb(216, 38, 38);
 }
 
 .app-container{
